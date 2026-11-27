@@ -1,6 +1,6 @@
-[![SVG Banners](https://svg-banners.vercel.app/api?type=origin&text1=GKD第三方订阅规则&text2=💖%20GKD_subscription&width=800&height=350)](https://github.com/Lin-arm/GKD_subscription)
+[![SVG Banners](https://svg-banners.vercel.app/api?type=origin&text1=GKD第三方订阅规则&text2=💖%20GKD_subscription&width=800&height=350)](https://github.com/deguuuu/GKD_subscription)
 
-[![Release](https://img.shields.io/badge/发行版-v{{VERSION}}-blue)](https://github.com/Lin-arm/GKD_subscription/releases/latest)
+[![Release](https://img.shields.io/badge/发行版-v{{VERSION}}-blue)](https://github.com/deguuuu/GKD_subscription/releases/latest)
 [![已适配应用](https://img.shields.io/badge/已适配应用-{{APP_SIZE}}-brightgreen)](./dist/README.md#应用规则)
 [![全局规则组](https://img.shields.io/badge/全局规则组-{{GLOBALGROUP_SIZE}}-blueviolet)](./dist/README.md#全局规则)
 [![应用规则组](https://img.shields.io/badge/应用规则组-{{GROUP_SIZE}}-orange)](./dist/README.md#应用规则)
@@ -8,28 +8,19 @@
 
 ## 📢声明
 
-- **本仓库为原仓库停更后，由社区续更的Fork版**
+- **本仓库为个人独立维护的 GKD 第三方订阅规则**
 - **禁止在国内平台传播**
 - **本仓库仅供学习交流使用**
 - **精力有限，随缘更新**
 
 ## 🚀订阅
 
-> [!WARNING]
-> `gkd667.vv.ax` 域名的订阅源已停用，请更换其下方的其他源。
-
 复制以下任一链接到 GKD 订阅的右下角 **+** 号那里导入，即可使用
-
-- CloudFlare源 (国内可用)
-
-  ```txt
-  https://gkd-subscription-667.pages.dev/gkd.json5
-  ```
 
 - GitHub源 (国内需要魔法)
 
   ```txt
-  https://raw.githubusercontent.com/Lin-arm/GKD_subscription/main/dist/gkd.json5
+  https://raw.githubusercontent.com/deguuuu/GKD_subscription/main/dist/gkd.json5
   ```
 
 <details>
@@ -38,19 +29,19 @@
 - Xget源 (国内可用)
 
   ```txt
-  https://xget.xi-xu.me/gh/Lin-arm/GKD_subscription/raw/main/dist/gkd.json5
+  https://xget.xi-xu.me/gh/deguuuu/GKD_subscription/raw/main/dist/gkd.json5
   ```
 
 - jsdelivr源一 (国内可用但可能不稳定)
 
   ```txt
-  https://fastly.jsdelivr.net/gh/Lin-arm/GKD_subscription@main/dist/gkd.json5
+  https://fastly.jsdelivr.net/gh/deguuuu/GKD_subscription@main/dist/gkd.json5
   ```
 
 - jsdelivr源二 (国内可用但可能不稳定,更新滞后24h)
 
   ```txt
-  https://cdn.jsdelivr.net/gh/Lin-arm/GKD_subscription@main/dist/gkd.json5
+  https://cdn.jsdelivr.net/gh/deguuuu/GKD_subscription@main/dist/gkd.json5
   ```
 
 </details>
@@ -59,13 +50,13 @@
 
 - **致力于编写效率最高、误触最低、覆盖最全面的规则**
 
-- **已适配的规则需要等待发布更新才能生效，北京时间每天凌晨2:30后会自动发布更新，如果规则没有改动则不会发布更新，在 `GKD订阅界面` 下拉就能检测是否有更新 -> [点击查看更新日志](https://github.com/Lin-arm/GKD_subscription/releases)**
+- **已适配的规则需要等待发布更新才能生效，在 `GKD订阅界面` 下拉就能检测是否有更新 -> [点击查看更新日志](https://github.com/deguuuu/GKD_subscription/releases)**
 
 - **仅启用 `开屏广告` 一类规则，其它所有规则均需用户手动打开，规则类别里可以批量开启某一类规则，建议按需开启规则，不要无脑开启规则，开启过多规则可能造成规则阻塞从而导致规则触发缓慢甚至不触发，并且规则开启越多耗电也越多 -> [点击查看耗电说明](https://gkd.li/guide/faq#power)**
 
-- **请求适配或报告问题 -> [点击反馈](https://github.com/Lin-arm/GKD_subscription/issues/new/choose)**
+- **请求适配或报告问题 -> [点击反馈](https://github.com/deguuuu/GKD_subscription/issues/new/choose)**
 
-- **交流讨论（不要在这里反馈） -> [点击查看或开启讨论](https://github.com/Lin-arm/GKD_subscription/discussions)**
+- **交流讨论（不要在这里反馈） -> [点击查看或开启讨论](https://github.com/deguuuu/GKD_subscription/discussions)**
 
 - **欢迎贡献规则，提交pr前请确认您已仔细阅读 [贡献指南](./CONTRIBUTING.md) 和 [API文档](https://gkd.li/api/)，规则编写可参考 [个人收集的通用规则以及适用场景](./docs/Selectors.md)**
 
@@ -92,15 +83,18 @@
 3. [Lin-arm/GKD_subscription](https://github.com/Lin-arm/GKD_subscription)
     Fork 自 AIsouler 版本，2026年2月从 `v406` 开始由社区续更至今
 
+4. [deguuuu/GKD_subscription](https://github.com/deguuuu/GKD_subscription)
+    本仓库，从 Lin-arm 版本独立维护
+
 ## 🥇感谢以下开发者的贡献
 
-![img](https://contrib.rocks/image?repo=Lin-arm/GKD_subscription&max=200&_v={{VERSION}})
+![img](https://contrib.rocks/image?repo=deguuuu/GKD_subscription&max=200&_v={{VERSION}})
 
 <!-- repobeats 已失效 -->
 <!-- ![Alt](https://repobeats.axiom.co/api/embed/db6f46a4bdc4e760fb51976db276f1febef5bdce.svg "报告分析图") -->
 
 ## 📈Star History
 
-<!-- [![Star History Chart](https://api.star-history.com/chart?repos=Lin-arm/GKD_subscription&type=date&legend=top-left)](https://www.star-history.com/?repos=Lin-arm%2FGKD_subscription&type=date&legend=top-left) -->
+<!-- [![Star History Chart](https://api.star-history.com/chart?repos=deguuuu/GKD_subscription&type=date&legend=top-left)](https://www.star-history.com/?repos=deguuuu%2FGKD_subscription&type=date&legend=top-left) -->
 
-[![Star History Chart](https://starhistory.link/Lin-arm/GKD_subscription.svg?theme=rose&style=glass)](https://starhistory.link/Lin-arm/GKD_subscription)
+[![Star History Chart](https://starhistory.link/deguuuu/GKD_subscription.svg?theme=rose&style=glass)](https://starhistory.link/deguuuu/GKD_subscription)

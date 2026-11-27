@@ -16,12 +16,12 @@ apps.forEach((appConfig) => {
 });
 
 export default defineGkdSubscription({
-  id: 667,
-  name: 'id667的GKD订阅🚀',
+  id: 1677087669,
+  name: 'deguuuu的GKD订阅🚀',
   version: 1,
-  author: '👻',
+  author: 'deguuuu',
   checkUpdateUrl: './gkd.version.json5',
-  supportUri: 'https://github.com/Lin-arm/GKD_subscription/issues/new/choose',
+  supportUri: 'https://github.com/deguuuu/GKD_subscription/issues/new/choose',
   categories,
   globalGroups,
   apps: rawApps,
