@@ -16,7 +16,7 @@ apps.forEach((appConfig) => {
 });
 
 export default defineGkdSubscription({
-  id: 1677087669,
+  id: 1974369502,
   name: 'deguuuu的GKD订阅🚀',
   version: 1,
   author: 'deguuuu',
