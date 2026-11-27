@@ -11,10 +11,11 @@ export default defineGkdApp({
       matchTime: 10000,
       actionMaximum: 1,
       resetMatch: 'app',
+      priorityTime: 10000,
       rules: [
         {
           activityIds: '.ui.activity.WelcomeActivity',
-          matches: '@[vid="skipPart"][clickable=true]',
+          matches: '@[vid="skipPart"]',
           snapshotUrls: 'https://i.gkd.li/i/1795792471948',
         },
       ],
