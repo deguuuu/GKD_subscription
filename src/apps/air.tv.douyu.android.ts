@@ -14,11 +14,16 @@ export default defineGkdApp({
       priorityTime: 10000,
       rules: [
         {
-          activityIds:
+          activityIds: [
             'tv.douyu.view.activity.launcher.DYSplashLauncherActivity',
+            'com.douyu.module.home.pages.main.MainActivity',
+          ],
           matches:
             '@[text^="跳过"][text.length<10][clickable=true][visibleToUser=true]',
-          snapshotUrls: 'https://i.gkd.li/i/1796799414691',
+          snapshotUrls: [
+            'https://i.gkd.li/i/1796799414691',
+            'https://i.gkd.li/i/1796996809498',
+          ],
         },
       ],
     },
